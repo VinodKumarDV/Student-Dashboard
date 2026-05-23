@@ -1,7 +1,3 @@
-
-It looks solid, clean, and covers the essential bases for a standard setup. However, since you already have the API specifications ready, adding a quick overview of the available endpoints and the default local ports will make it look like a truly professional, production-ready repository.
-Here is an enhanced version that adds just enough detail to make it highly informative without creating unnecessary clutter:
-
 ---
 # Progressive Student Dashboard
 A web-based student dashboard application featuring role-based navigation, analytics tracking, and data visualizations.
